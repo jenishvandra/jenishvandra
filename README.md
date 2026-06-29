@@ -22,9 +22,6 @@ For Collaboration, Projects, or Anything Else 😊
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=jenishvandra&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 ---
 [![](https://komarev.com/ghpvc/?username=jenishvandra&icon=0&color=0)](https://visitcount.itsvg.in)
 
