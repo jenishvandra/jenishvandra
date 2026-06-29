@@ -1,4 +1,17 @@
+# 💫 Hi 👋, I'm Jeneesh Vandra
 
+### A passionate Computer Science Engineering Student | Full Stack Developer
+
+📧 **Email Me:** **vandrajenish@gmail.com**  
+For Collaboration, Projects, or Anything Else 😊
+
+---
+
+## 🌐 Connect with Me
+
+📧 Email: **alamimran613@live.com**
+
+---
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/vandra_jenish?igsh=dW83ZnQweHk1Nncz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/jenish-vandra-b40023395) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vandrajenish@gmail.com) 
 
